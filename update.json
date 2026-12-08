@@ -1,13 +1,23 @@
 {
-    "latestVersion":  "1.23.121",
-    "versionCode":  146,
-    "apkUrl":  "https://github.com/RisBuhan/update/releases/download/v1.23.121/KANA-POS-v1.23.121.apk",
-    "sha256":  "a829fdd5db2798cbc743bae0bfd6892be190d4f26aa2c66e92d1ee27b95783cc",
+    "latestVersion":  "1.23.122",
+    "versionCode":  147,
+    "apkUrl":  "https://github.com/RisBuhan/update/releases/download/v1.23.122/KANA-POS-v1.23.122.apk",
+    "sha256":  "eb9edce2146cf373963215de1bd2386b64b43448462fbbf2dfb2a23cfa678bd8",
     "releaseDate":  "2026-12-08",
     "releaseNotes":  [
                          "Penyempurnaan mekanisme build dan update APK KANA POS."
                      ],
     "history":  [
+                    {
+                        "version":  "1.23.122",
+                        "versionCode":  147,
+                        "apkUrl":  "https://github.com/RisBuhan/update/releases/download/v1.23.122/KANA-POS-v1.23.122.apk",
+                        "sha256":  "eb9edce2146cf373963215de1bd2386b64b43448462fbbf2dfb2a23cfa678bd8",
+                        "releaseDate":  "2026-12-08",
+                        "releaseNotes":  [
+                                             "Penyempurnaan mekanisme build dan update APK KANA POS."
+                                         ]
+                    },
                     {
                         "version":  "1.23.121",
                         "versionCode":  146,
